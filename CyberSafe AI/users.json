@@ -1,0 +1,66 @@
+{
+    "admin": {
+        "password": "password123",
+        "email": "admin@example.com"
+    },
+    "rishabpal428@gmail.com": {
+        "password": "Rishab@7703",
+        "email": "rishabpal428@gmail.com@example.com"
+    },
+    "ABC": {
+        "password": "12345678",
+        "email": "ABC@example.com"
+    },
+    "parth": {
+        "password": "parth123",
+        "email": "parth@example.com"
+    },
+    "123": {
+        "password": "fgf",
+        "email": "123@example.com"
+    },
+    "12345": {
+        "password": "abscd",
+        "email": "12345@example.com"
+    },
+    "Rishab@7703": {
+        "password": "Rishab@7703",
+        "email": "Rishab@7703@example.com"
+    },
+    "Rishab@1234": {
+        "password": "Rishab@1234",
+        "email": "Rishab@1234@example.com"
+    },
+    "Parth@987": {
+        "password": "Parth@12345",
+        "email": "Parth@987@example.com"
+    },
+    "Rishab@789": {
+        "password": "Rishab@678",
+        "email": "Rishab@789@example.com"
+    },
+    "OmParab@509": {
+        "password": "OmParab@409",
+        "email": "Om509@gmail.com"
+    },
+    "Parth@2004": {
+        "password": "ParthM@123",
+        "email": "parth@gmail.com"
+    },
+    "Rishab@12345": {
+        "password": "Rishab@7703",
+        "email": "rishabpal428@gmail.com"
+    },
+    "jkk@568": {
+        "password": "Rishab@1234",
+        "email": "sd@yahoo.com"
+    },
+    "Rishab@1323": {
+        "password": "Rishab@1234",
+        "email": "sd@a.in"
+    },
+    "Omparab@17": {
+        "password": "Omparab@123",
+        "email": "omparab12345@gmail.com"
+    }
+}
